@@ -1,0 +1,5 @@
+.obsidian/
+.DS_Store
+.smart-env/
+.chum-cache/
+.claude/
